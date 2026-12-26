@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Acabas de entrar en el equipo de plataforma. El servicio `notify` (un script que manda avisos al canal del equipo) se empaqueta y despliega con un Makefile que nadie ha revisado desde que lo escribió alguien que ya no está. El CI lo llama con valores que controlan otras personas:

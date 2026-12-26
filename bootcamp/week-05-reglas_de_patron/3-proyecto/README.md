@@ -1,5 +1,11 @@
 # Proyecto — Compilador genérico para proyectos C
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Eres el primer ingeniero de build en una startup que acaba de decidir escribir su servicio de cálculo en C. El proyecto tiene tres módulos (`math_ops`, `string_ops`, `io`) y un ejecutable principal. Tu tarea es escribir el Makefile de manera que:

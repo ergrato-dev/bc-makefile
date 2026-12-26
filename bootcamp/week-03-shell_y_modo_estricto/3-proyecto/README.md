@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 El equipo de operaciones recibe cada mañana un CSV con las peticiones a su API (`timestamp,method,path,status`) y saca tres reportes con un script de shell: peticiones por código HTTP, rutas más visitadas y la lista de errores 5xx. El script tiene historia:

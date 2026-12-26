@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu equipo mantiene un monorepo con cuatro paquetes: `core` y `util` son librerías internas, `docs` genera la documentación y `app` empaqueta la aplicación, que **consume** los artefactos de `core` y `util`. Cada paquete tiene su propio Makefile y se construye con `make -C packages/<paquete> build`.

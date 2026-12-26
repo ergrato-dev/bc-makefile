@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Trabajas en una agencia web pequeña. El equipo mantiene 10 sitios HTML/CSS estáticos. Actualmente el proceso de desarrollo es manual: copian archivos a mano, abren un servidor con un comando que nadie recuerda, y el deploy es un rsync que cada quien ejecuta diferente.

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Eres el único platform engineer de una startup con tres ambientes: `dev`, `staging` y `prod`. El equipo despliega un servicio web y actualmente cada ambiente requiere un script diferente con paths y URLs hardcodeadas. Cada deploy manual genera inconsistencias.

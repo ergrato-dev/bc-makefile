@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Eres el responsable de infraestructura en un equipo que desarrolla una pequeña librería de utilidades en C. El proyecto tiene tres módulos (`main`, `greet`, `calc`), cada uno con su propio archivo fuente en `src/` y sus headers en `include/`. Hasta ahora compilaban todo manualmente con un script de shell que re-compila todo en cada ejecución. Tu tarea: reemplazarlo con un Makefile que use variables automáticas para hacer builds incrementales, limpios y parametrizables.

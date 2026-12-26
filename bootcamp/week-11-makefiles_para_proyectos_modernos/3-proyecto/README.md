@@ -4,6 +4,12 @@
 
 **Requisitos:** Python 3.14 y uv; Docker Engine 27+ con Compose v2 (solo para `build`, `up` y `deploy-prod`)
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu equipo acaba de decidir estandarizar todos los microservicios bajo la misma interfaz Make. El servicio `notificador` es el primero: un servidor Python que en producción corre en Docker, pero en desarrollo se ejecuta directamente con `python3`.
